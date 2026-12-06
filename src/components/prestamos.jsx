@@ -1,6 +1,6 @@
 
-import { prestamosActivos } from './prestamos.js';
-import { formatoFecha } from './fechas.js';
+import { prestamosActivos } from '../domain/prestamos.js';
+import { formatoFecha } from '../domain/fechas.js';
 
 export default function Prestamos({ datos, usuario }) {
   const lista = prestamosActivos(datos.prestamos, usuario);
