@@ -1,4 +1,4 @@
-// Funciones de fechas. Las fechas son texto 'AAAA-MM-DD'.
+
 const MS_DIA = 24 * 60 * 60 * 1000;
 
 export function hoyISO() {
