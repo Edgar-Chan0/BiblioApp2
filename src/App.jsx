@@ -3,7 +3,7 @@ import { crearSeed } from './data/seed.js';
 import { hoyISO } from './domain/fechas.js';
 import { reservarLibro } from './domain/prestamos.js';
 import FormReserva from './components/FormReserva.jsx';
-import Prestamos from './components/Prestamos.jsx';
+import Prestamos from './components/prestamos.jsx';
 
 const USUARIO = 'ana';
 
