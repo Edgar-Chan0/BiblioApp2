@@ -32,4 +32,4 @@ export default function Prestamos({ datos, usuario }) {
       )}
     </section>
   );
-}
+} 
