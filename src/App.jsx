@@ -40,7 +40,12 @@ export default function App({ hoy = hoyISO() }) {
     <div className="mx-auto flex min-h-screen max-w-md flex-col bg-fondo text-texto">
       <header className="flex items-center justify-between bg-primario p-4 text-fondo">
         <h1 className="text-xl font-bold">BiblioApp</h1>
-        <Boton variante="suave" type="button" onClick={restablecer}>
+        <Boton
+          variante="suave"
+          type="button"
+          onClick={restablecer}
+          className="bg-fondo text-primario"
+        >
           Restablecer
         </Boton>
       </header>
