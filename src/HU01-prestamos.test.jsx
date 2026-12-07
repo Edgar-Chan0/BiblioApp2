@@ -8,7 +8,7 @@ describe('HU-01 Mis préstamos', () => {
     expect(screen.getByText('Ingeniería de Software')).toBeTruthy();
     expect(screen.getByText('Devolución: 23/11/2026')).toBeTruthy();
     expect(screen.getByText('Redes de Computadoras')).toBeTruthy();
-    expect(screen.getByText('Clean Code')).toBeTruthy();
+    expect(screen.getByText('Fisica I')).toBeTruthy();
   });
 
   it('no muestra los préstamos de otras personas', () => {
