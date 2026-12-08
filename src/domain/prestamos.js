@@ -3,10 +3,15 @@ import { sumarDias } from './fechas.js';
 const PLAZO_DIAS = 7;
 
 export function prestamosActivos(prestamos, usuario) {
-  return prestamos.filter((p) => p.usuario === usuario && !p.devuelto);
+  return prestamos.filter(
+    (p) => p.usuario === usuario && !p.devuelto
+  );
 }
 
-export function reservarLibro(prestamos, { libroId, usuario, hoy }) {
+export function reservarLibro(
+  prestamos,
+  { libroId, usuario, hoy }
+) {
   const nuevo = {
     id: `P${Date.now()}`,
     libroId,
@@ -16,4 +21,8 @@ export function reservarLibro(prestamos, { libroId, usuario, hoy }) {
   };
 
   return [...prestamos, nuevo];
+}
+
+export function cancelarPrestamo(prestamos, id) {
+  return prestamos.filter((p) => p.id !== id);
 }

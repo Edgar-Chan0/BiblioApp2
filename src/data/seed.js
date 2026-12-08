@@ -1,17 +1,17 @@
-import { sumarDias } from '../domain/fechas.js';
+import { sumarDias } from '../domain/fechas.js'
 
 export function crearSeed(hoy) {
-  const en = (dias) => sumarDias(hoy, dias);
+  const en = (dias) => sumarDias(hoy, dias)
 
   return {
     libros: [
-      { id: 'L1', titulo: 'Ingeniería de Software', autor: 'Ian Sommerville', tema: 'software', ejemplares: 2 },
-      { id: 'L2', titulo: 'Redes de Computadoras', autor: 'Andrew Tanenbaum', tema: 'redes', ejemplares: 1 },
-      { id: 'L3', titulo: 'Fisica I', autor: 'Robert C. Martin', tema: 'software', ejemplares: 1 },
-      { id: 'L4', titulo: 'Bases de Datos', autor: 'Abraham Silberschatz', tema: 'datos', ejemplares: 3 },
-      { id: 'L5', titulo: 'Sistemas operativos antiguos', autor: 'Jeff Sutherland', tema: 'metodologías ágiles', ejemplares: 1 },
-      { id: 'L6', titulo: 'Curso intensivo de Python', autor: 'Eric Matthes', tema: 'programación', ejemplares: 3 },
-      { id: 'L7', titulo: 'Sistemas Operativos Modernos', autor: 'Andrew Tanenbaum', tema: 'sistemas', ejemplares: 1 },
+      { id: 'L1', titulo: 'Ingeniería de Software', autor: 'Claudio de Jesus', tema: 'software', ejemplares: 2 },
+      { id: 'L2', titulo: 'Redes de Computadoras', autor: 'Mauricio', tema: 'redes', ejemplares: 1 },
+      { id: 'L3', titulo: 'Clean Code', autor: 'Fernando', tema: 'software', ejemplares: 1 },
+      { id: 'L4', titulo: 'Bases de Datos', autor: 'Ricardo Chan', tema: 'datos', ejemplares: 3 },
+      { id: 'L5', titulo: 'Scrum', autor: 'Diego', tema: 'metodologías ágiles', ejemplares: 1 },
+      { id: 'L6', titulo: 'Curso intensivo de Python', autor: 'Andre', tema: 'programación', ejemplares: 3 },
+      { id: 'L7', titulo: 'Sistemas Operativos Modernos', autor: 'Andrew', tema: 'sistemas', ejemplares: 1 },
     ],
     prestamos: [
       { id: 'P1', libroId: 'L1', usuario: 'ana', vence: en(5), devuelto: false },
@@ -22,5 +22,6 @@ export function crearSeed(hoy) {
       { id: 'P6', libroId: 'L4', usuario: 'carla', vence: en(9), devuelto: false },
       { id: 'P7', libroId: 'L7', usuario: 'carla', vence: en(6), devuelto: false },
     ],
-  };
+  }
 }
+``
